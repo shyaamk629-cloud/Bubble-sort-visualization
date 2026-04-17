@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RankerRoyale - Live Leaderboard</title>
+    <meta name="description" content="A real-time social leaderboard with visual bubble sorting.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>👑 RankerRoyale</h1>
+            <p>Live Real-Time Leaderboard</p>
+        </header>
+
+        <div class="controls">
+            <button id="add-points-btn">
+                Simulate Action (Add Points)
+            </button>
+        </div>
+
+        <div class="leaderboard" id="leaderboard">
+            <!-- Cards will be injected by JavaScript -->
+        </div>
+    </div>
+    
+    <!-- Info Footer -->
+    <div class="info">
+        <p>This prototype demonstrates <b>Bubble Sort</b>. When scores change, contestants physically "bubble up" to their correct ranks.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
